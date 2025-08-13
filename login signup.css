@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: papayawhip;
+}
+
+.container {
+    width: 100%;
+    max-width: 350px;
+    background-color: #ffffff;
+     padding: 20px; 
+     border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color:thistle;
+    height: 400px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+ .input-group {
+     margin-bottom: 15px; 
+}
+
+ label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}  
+
+ input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+} 
+
+ input:focus {
+    outline: none;
+    border-color: #007bff;
+}     
+
+  .error {
+    color: red;
+    font-size: 12px;
+}  
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.signup-btn {
+    background-color: #28a745;
+}
+
+.cancel-btn {
+    background-color: #dc3545;
+}
+
+.hidden {
+    display: none;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}

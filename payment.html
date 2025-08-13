@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PG Payment Gateway</title>
+  <link rel="stylesheet" href="payment.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Complete Your Payment</h2>
+    
+    <div class="payment-methods">
+      <button onclick="showForm('card')">
+        <img src="Images/credit card logo.avif" height="30px" alt="Card" />
+        Card Payment
+      </button>
+      <button onclick="showForm('phonepe')">
+        <img src="Images/phone pay logo.png"  height="30px"  alt="PhonePe" />
+        PhonePe
+      </button>
+      <button onclick="showForm('gpay')">
+        <img src="Images/google pay logo.jpg"   height="30px"  alt="Google Pay" />
+        Google Pay
+      </button>
+      <button onclick="showForm('paytm')">
+        <img src="Images/pytm logo.png"   height="30px" alt="Paytm" />
+        Paytm Wallet
+      </button>
+    </div>
+
+    <div class="form-container">
+      <form id="card" class="payment-form hidden">
+        <h3>Card Payment</h3>
+        <input type="text" placeholder="Cardholder Name" required />
+        <input type="text" placeholder="Card Number" required />
+        <input type="text" placeholder="MM/YY" required />
+        <input type="text" placeholder="CVV" required />
+        <input type="number" placeholder="Amount (₹)" required />
+        <button type="submit">Pay Now</button>
+      </form>
+
+      <form id="phonepe" class="payment-form hidden">
+        <h3>PhonePe</h3>
+        <input type="text" placeholder="PhonePe Number" required />
+        <input type="number" placeholder="Amount (₹)" required />
+        <button type="submit">Pay with PhonePe</button>
+      </form>
+
+      <form id="gpay" class="payment-form hidden">
+        <h3>Google Pay</h3>
+        <input type="text" placeholder="GPay Number" required />
+        <input type="number" placeholder="Amount (₹)" required />
+        <button type="submit">Pay with Google Pay</button>
+      </form>
+
+      <form id="paytm" class="payment-form hidden">
+        <h3>Paytm Wallet</h3>
+        <input type="text" placeholder="Paytm Number" required />
+        <input type="number" placeholder="Amount (₹)" required />
+        <button type="submit">Pay with Paytm</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="payment.js"></script>
+</body>
+</html>

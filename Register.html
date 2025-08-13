@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PG Register</title>
+  <link rel="stylesheet" href="Register.css" />
+</head>
+<body>
+  <div class="container">
+    <form id="registerForm">
+      <h2>Register</h2>
+   
+      <div class="input-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required />
+      </div>
+
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required />
+      </div>
+
+      <div class="input-group">
+        <label for="mobile">Mobile Number</label>
+        <input type="tel" id="mobile" pattern="[0-9]{10}" required />
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" required />
+      </div>
+
+      <div class="input-group">
+        <label for="repeatPassword">Repeat Password</label>
+        <input type="password" id="repeatPassword" required />
+      </div>
+
+      <button type="submit"> <a href="login signup.html">Register</a></button>
+    </form>
+  </div>
+
+  <script src="register.js"></script>
+</body>
+</html>

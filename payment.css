@@ -1,0 +1,292 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: whitesmoke;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    max-width: 500px;* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: rgb(154, 111, 32);
+      color: #333;
+      padding: 20px;
+    }
+    
+    .container {
+      max-width: 500px;
+      margin: auto;
+      background: rgb(127, 12, 12);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #222;
+    }
+    
+    .payment-methods {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    
+    .payment-methods button {
+      flex: 1 1 45%;
+      background: #00cca0;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    
+    .payment-methods button:hover {
+      background: #707881;
+    }
+    
+    .payment-form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    
+    .payment-form input {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    
+    .payment-form button {* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #e0eafc, #cfdef3);
+      color: #333;
+      padding: 40px 20px;
+    }
+    
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: #fff;
+      padding: 40px 35px;
+      border-radius: 15px;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+      color: #222;
+    }
+    
+    .payment-methods {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+    
+    .payment-methods button {
+      flex: 1 1 48%;
+      background: #0077cc;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 16px;
+      transition: background 0.3s ease;
+    }
+    
+    .payment-methods button:hover {
+      background: #005fa3;
+    }
+    
+    .payment-form {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-top: 20px;
+    }
+    
+    .payment-form h3 {
+      text-align: center;
+      color: #444;
+      margin-bottom: 10px;
+    }
+    
+    .payment-form input {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    
+    .payment-form button {
+      background: #28a745;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 17px;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+    
+    .payment-form button:hover {
+      background: #218838;
+    }
+    
+    .hidden {
+      display: none;
+    }
+    
+    /* Responsive Styling */
+    @media (max-width: 600px) {
+      .container {
+        padding: 25px 20px;
+      }
+    
+      .payment-methods {
+        flex-direction: column;
+      }
+    
+      .payment-methods button {
+        flex: 1 1 100%;
+        font-size: 15px;
+      }
+    }
+    
+      background: #28a745;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    
+    .payment-form button:hover {
+      background: #218838;
+    }
+    
+    .hidden {
+      display: none;
+    }
+    
+    @media (max-width: 480px) {
+      .payment-methods {
+        flex-direction: column;
+      }
+    
+      .payment-methods button {
+        flex: 1 1 100%;
+      }
+    
+      .container {
+        padding: 20px 15px;
+      }
+    }
+    
+    margin: 40px auto;
+  
+   padding: 25px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 12px;
+  }
+  
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .payment-method {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .method {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    background: #f0f0f0;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .method:hover,
+  .method.active {
+    border-color: #007BFF;
+    background: #e0f0ff;
+  }
+  
+  .method img {
+    height: 30px;
+    margin-right: 15px;
+  }
+  
+  .payment-form {
+    margin-top: 25px;
+    display: none;
+  }
+  
+  .payment-form.active {
+    display: block;
+  }
+  
+  input[type="text"],
+  input[type="number"],
+  input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  input[type="submit"] {
+    background: #007BFF;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 500px) {
+    .container {
+      margin: 20px;
+      padding: 15px;
+    }
+  
+    .method img {
+      height: 25px;
+    }
+  }
+
+  

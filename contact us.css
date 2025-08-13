@@ -1,0 +1,9 @@
+h1{
+    justify-content: center; 
+    display: flex;
+    color:lightcoral;
+    background-color:bisque;
+  }
+   body{
+      background-color:lavender;
+   }

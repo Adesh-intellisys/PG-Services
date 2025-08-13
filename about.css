@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+  }
+  
+/* Navbar */
+.navbar-section {
+    background: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+
+  
+.pg-logo img {
+    width: 80px;
+    height: auto;
+  }
+  
+  .pg-title img {
+    width: 220px;
+    height: auto;
+  }
+  
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  .nav-links a:hover {
+    color:orange;
+  }
+  
+/* Footer */
+.Footer-section {
+    background-color: #2c3e50;
+    color: white;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-around;
+  }
+  
+  .footerlogo-image img {
+    width: 50px;
+    margin-bottom: 30px;
+  }
+  
+  .footerlogo-image p {
+    max-width: 300px;
+  }
+  
+  .contact-info, .social-links {
+    max-width: 300px;
+  }
+  
+  .social-links a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin: 5px 0;
+  }
+  .social-links a:hover {
+    text-decoration: underline;
+  }
+  .copyright {
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.9rem;
+    color:white;
+    text-decoration: none;
+  
+  }
+  .address p{
+    margin-top: 10%;
+  }
+     .footerlogo-image img{
+    height:5%;
+   } 
+  

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intellisys PG</title>
+  <link rel="stylesheet" href="homepage.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-container">
+      <div class="logo-title">
+        <!-- <img src="/Images/Logo image.jpg" alt="PG Logo" class="logo"> -->
+        <span class="title">Intellisys PG</span>
+      </div>
+  
+      <div class="menu-toggle" id="mobile-menu">
+        <i class="fas fa-bars"></i>
+      </div>
+  
+      <nav class="nav-links" id="navbar-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact us.html">Contact Us</a>
+        <a href="login signup.html">Login/Sign Up</a>
+      </nav>
+    </div>
+  </header>
+  
+
+  <main class="main-cotainer">
+    <h2>Welcome to our PG services</h2>
+
+    <section class="search-section">
+      <h1>Intellisys PG</h1>
+      <p>India's Largest PG Network to Book your PG Online</p>
+  
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Enter city name, area etc..." />
+        <button class="search-btn" onclick="filterPGs()"><i class="fas fa-search"></i></button>
+        <!-- <button class="near-me-btn">Near me</button> -->
+      </div>
+  
+      
+      <div class="cities">
+        <div class="city"><img src="Images/Mysuru-Palace-banner-1920_1100.jpg" alt="Bengaluru"/><span>Bengaluru</span></div>
+        <div class="city"><img src="Images/pune city images.jpg" alt="pune"/><span>Pune</span></div>
+        <div class="city"><img src="Images/mumbai city.jpg" alt="Mumbai"/><span>Mumbai</span></div>
+        <div class="city"><img src="Images/chennai city.jpg" alt="chennai"/><span>Chennai</span></div>
+        <div class="city"><img src="Images/Hydrabad city.jpg" alt="Hydrabad"/><span>Hydrabad</span></div>
+      </div>
+    </section>
+  
+    <section class="listings" id="listingsection">
+      <!-- Sample card structure with city name in data-city -->
+      <div class="card" data-city="Bengaluru">
+        <img src="Images/pg img1.jpg">
+        <div class="card-content">
+          <h3>Boys PG in Bangalore</h3>
+          <p>Near Electronic City. ₹9000/month</p>
+        </div>
+      </div>
+      <div class="card" data-city="Pune">
+        <img src="Images/pg img2.webp">
+        <div class="card-content">
+          <h3>Girl PG in Pune</h3>
+          <p>Near ME Engg Clg. ₹7300/month</p>
+        </div>
+      </div>
+      <div class="card" data-city="Hydrabad">
+        <img src="Images/pg img3.webp">
+        <div class="card-content">
+          <h3>Boys PG in Hydrabad</h3>
+          <p>Near Connaught Place. ₹6500/month</p>
+        </div>
+      </div>
+      <div class="card" data-city="Chennai">
+        <img src="Images/pg img9.avif">
+        <div class="card-content">
+          <h3>Girls PG in Chennai</h3>
+          <p>Near shopping mall</p>
+        </div>
+      </div>
+      <div class="card" data-city="Mumbai">
+        <img src="Images/pg img5.jpg">
+        <div class="card-content">
+          <h3>Girls PG in Mumbai</h3>
+          <p>Near Hotel Krishna ₹8500/month</p>
+        </div>
+      </div>
+
+      <div class="card" data-city="Hydrabad">
+        <img src="Images/img4.jpg">
+        <div class="card-content">
+          <h3>Girls PG in Hydrabad</h3>
+          <p>Near Connaught Place. ₹6500/month</p>
+        </div>
+      </div>
+      <div class="card" data-city="Chennai">
+        <img src="Images/pg img4.avif">
+        <div class="card-content">
+          <h3>Girls PG in Chennai</h3>
+          <p>Near shopping mall</p>
+        </div>
+      </div>
+      <div class="card" data-city="Bengaluru">
+        <img src="Images/pg img8.avif">
+        <div class="card-content">
+          <h3>Girls PG in Benguluru</h3>
+          <p>Near Electronic City. ₹9000/month</p>
+        </div>
+      </div>
+      <div class="card" data-city="Mumbai">
+        <img src="Images/pg img1.jpg">
+        <div class="card-content">
+          <h3>Boys PG in Mumbai</h3>
+          <p>Near Hotel Krishna ₹8500/month</p>
+        </div>
+      </div>
+
+      <!-- Add more cards here with correct data-city -->
+    </section>
+
+    </section>
+    <section class="hero-section">
+      <!-- <div class="hero-image"> -->
+      <!-- <img src="" alt="hero image"> -->
+      </div>
+
+      <div class="about-section">
+        <h3>About Intellisys PG</h3>
+        <div class="about-info">
+          <p>
+            We,at Intellisys PG, are India's fastest-growing network of managed Paying Guest (PG) rentals. We hope to
+            provide you with the best renting solutions with the help of our designs and technology.Our services across
+            the country will help you find and book Paying Guest (PG) rental homes.
+            <button type="btn1" class="readmore-btn1"> Read More</button>
+          </p>
+        </div>
+
+        <div class="about-image">
+          <img src="Images/img1.jpg" alt="About Image">
+        </div>
+      </div>
+
+      <div class="howitswork-section">
+        <h3>How it's Work</h3>
+        <p>
+          Our process is simple and very different from those of others in this industry. The search process is
+          streamlined by the locality or landmark of your choice. This allows you to find the right hostel or room. You
+          can choose the subscription plan that best suits your needs.
+        </p>
+        <div class="search">
+          <img src="/Images/Search image.jpg" alt="search image">
+          <h4>Search</h4>
+          <p>
+            Fill the search fields like your locality,or city,boys pg or girls pg
+          </p>
+        </div>
+
+        <div class="makepayments">
+          <img src="/Images/make payment.jpg" alt="Make payments">
+          <h4>Make Payment</h4>
+          <p>
+            Select your PG Rental Home,Sharing Type and make payment Online.
+          </p>
+        </div>
+
+        <div class="bookingconfirmation">
+          <img src="/Images/booking confirmation.jpg" alt="Booking Confirmation">
+          <h4>Booking Confirmation</h4>
+          <p>
+            Your subscription and booking date confirmed.
+          </p>
+        </div>
+      </div>
+
+      <div class="whatweoffer-section">
+        <h3>What we offer</h3>
+        <p>
+          The listed services are offered to all our customers. We assure you the best deals in all our properties and
+          the chance to live a more luxurious life with lesser cost.
+        </p>
+        <div class="findpg">
+          <img src="/Images/Pin image.jpg" alt="Pin Image">
+          <h4>Find PGs Near You</h4>
+          <p>
+            Find Paying guests near you by selecting your location. We cover more than 50+ localities in every city.
+          </p>
+        </div>
+        <!-- 
+        <div class="onlinebooking" >
+          <img src="/Images/online booking.jpg" alt="online booking">
+          <h4>Book Online</h4>
+          <p>
+            Book your PG online through our web portal or mobile application. Avail discounts that are available for booking online.
+          </p>
+        </div> -->
+
+        <!-- Updated online booking card -->
+        <div class="online booking">
+          <img src="/Images/online booking.jpg" alt="online booking">
+          <a href="registerpage.html">
+            <h4>Book Online</h4>
+          </a>
+          <p>
+            Book your PG online through our web portal or mobile application. Avail discounts that are available for
+            booking online.
+          </p>
+
+        </div>
+
+
+        <div class="bestdeal">
+          <img src="/Images/tag image.jpg" alt="Tag Image">
+          <h4>Best Deals On PGs</h4>
+          <p>
+            We have tie ups with PGs in every city. We make sure that our customers get the best deals for PGs.
+          </p>
+        </div>
+      </div>
+
+      <div class="Amenities-section">
+        <h3>Amenities List</h3>
+        <p>
+          We provide all the amenities, some amenities are surely available for all our service places. Some of the
+          items only you may get by request, because that type of amenities are not mandatory.
+        </p>
+
+        <div class="Amenities-grid">
+          <div class="Amenities-grid-item">
+            <h4><i class="fa-solid fa-fan"></i> Air Conditioner</h4>
+            <p>Surely Available</p>
+          </div>
+          <div class="Amenities-grid-item">
+            <h4><i class="fa-solid fa-tv"></i> Flat TV</h4>
+            <p>Surely Available</p>
+          </div>
+          <div class="Amenities-grid-item">
+            <h4><i class="fa-solid fa-lock"></i> Locker</h4>
+            <p>Surely Available</p>
+          </div>
+          <div class="Amenities-grid-item">
+            <h4><i class="fa-solid fa-building"></i> Balcony</h4>
+            <p>You need to request</p>
+          </div>
+          <div class="Amenities-grid-item">
+            <h4><i class="fa-solid fa-glass-water-droplet"></i> Hot and Cold Water</h4>
+            <p>Surely Available</p>
+          </div>
+          <div class="Amenities-grid-item">
+            <h4><i class="fa-solid fa-table-list"></i> Read Table</h4>
+            <p>Surely Available</p>
+          </div>
+          <div class="Amenities-grid-item">
+            <h4><i class="fa-solid fa-bed"></i> Extra Table</h4>
+            <p>You need to request</p>
+          </div>
+          <div class="Amenities-grid-item">
+            <h4><i class="fa-solid fa-wifi"></i> Wifi</h4>
+            <p>Surely Available</p>
+          </div>
+        </div>
+      </div>
+      </div>
+      </div>
+
+    </section>
+  </main>
+
+  <Footer class="Footer-section">
+    <div class="footerlogo-image">
+      <p>
+        About Intellisys PG
+      </p>
+      <p>
+        Intellisys PG is India's Largest growing "PG Rental Network" attempting to provide better Paying Guest
+        Accommodation Via our technology platform. We help find the best PG rental across Major Indian Cities.
+      </p>
+    </div>
+
+    <div class="contact-info">
+      <h3>Contact Info</h3>
+      <p class="address">
+        <i class="fa-solid fa-location-dot"></i>
+        Wipro Circle,Opp.to Wipro Company, Hinjawadi Phase II,Hinjawadi Rajiv Gandhi Infotech Park,Pune, Maharashtra
+        411057
+      </p>
+      <p><i class="fa-solid fa-phone"></i>+91 91128 17771</p>
+      <p><i class="fa-solid fa-envelope"></i>intellisyspg@gmail.com</p>
+    </div>
+
+    <div class="social-links">
+      <h4>Connect with us on</h4>
+      <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i>Facebook</a>
+      <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i>Instagram</a>
+      <a href="https://x.com/"><i class="fa-brands fa-square-x-twitter"></i>Twitter</a>
+    </div>
+     
+    <div class="copyright">
+      <p>
+        <i class="fa-regular fa-copyright"></i>2025<a href="homepage.html">Intellisys PG</a>.All Rights Reserved
+      </p>
+    </div>
+  </Footer>
+         
+  <script src="homepage.js"></script>
+  
+</body>
+
+</html>
